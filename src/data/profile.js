@@ -129,7 +129,7 @@ export const experience = [
     ],
   },
   {
-    role: 'Intern Data & AI Engineer',
+    role: 'Data & AI Engineer',
     company: 'EverestX Technologies (outsourced to SL Mobility)',
     type: 'Internship',
     period: 'July 2025 – Dec 2025',
